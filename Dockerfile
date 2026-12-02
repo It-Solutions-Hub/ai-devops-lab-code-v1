@@ -4,7 +4,7 @@
 FROM python:3.11-slim
 
 RUN pip install --no-cache-dir \
-    scikit-learn==1.9.0 \
+    scikit-learn==1.7.2 \
     pandas \
     mlflow==3.15.2
 
