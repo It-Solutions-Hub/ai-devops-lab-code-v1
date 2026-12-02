@@ -20,7 +20,7 @@ LAB_IMAGE = "ai-devops-lab:1.0"
 
 # Replace with the VERIFIED Docker network gateway
 # reachable from Minikube Pods.
-MLFLOW_TRACKING_URI = "http://192.168.49.1:5000"
+MLFLOW_TRACKING_URI = "http://<gateway-ip>:5000"
 
 
 # --------------------------------------------------
